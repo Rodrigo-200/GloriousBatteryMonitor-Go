@@ -8,7 +8,7 @@ on:
 
 jobs:
   build-and-test:
-    runs-on: windows-latest
+    runs-on: avrea-windows-2025-2-vcpu
 
     steps:
       - uses: actions/checkout@v4
